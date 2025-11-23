@@ -3,127 +3,457 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ArchiWeb</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Docment</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-   
- <div class="container">
 
-    <div class="sidebar">
-        <div class="logo">
-        <i class="fa-solid fa-book-open"></i>
-        </div>
-        <ul class="icone-list">
-         <li> <i class="fa-solid fa-book"></i>
-         <li><i class="fa-solid fa-house"></i></li>
-         <li></li> <i class="fa-solid fa-envelope"></i></li> 
-        <li><i class="fa-solid fa-envelope"></i></li> 
-          <li><i class="fa-solid fa-bell"></i></li> 
-          <li><i class="fa-solid fa-gear"></i></li> 
-        </ul>
-    </div>
-
-    <div class="main">
-        <div class="header">
-            <h3>Hello John</h3>
-            <div class="search-box">
-                <input type="text" placeholder="Search">
-                <i class="fa-solid fa-magnifying-glass"></i>
-            </div>
-        </div>
-
-        <div class="offer">
-            <div class="offer-text">
-                <h2>Make Your First Order<br>and Get <span>50% Off</span></h2>
-                <p>Order your favorite pizza and enjoy delicious taste!</p>
-                <button>Order Now</button>
-            </div>
-            <img src="image/pizaa.png" alt="Pizza Offer">
-        </div>
-
-        <div class="menu">
-            <div class="menu-header">
-                <h3>Our Menu</h3>
-                <div class="menu-categories">
-                    <button class="active">Pizza</button>
-                    <button>Burger></button>
-                    <button>Fries</button>
-                    <button>Pack</button>
-                    <a href="#">See All</a>
+  <header class="main-header">
+        <div class="top-bar">
+            <div class="container d-flex justify-content-between align-items-center py-2">
+                <div class="left-info d-flex align-items-center">
+                    <img src="image/merto.png" alt="Merto Logo" class="logo"> <span class="ms-3"> <i class="fa-solid fa-phone"></i>Contact us 24/7 (+92 3942 24 7879)</span>
+                </div>
+                <div class="right-info d-flex align-items-center">
+                    <div class="d-flex align-items-center me-3">
+                        <select class="form-select form-select-sm border-0 bg-transparent text-dark">
+                            <option>English</option>
+                            <option>Arabic</option>
+                        </select>
+                        <select class="form-select form-select-sm border-0 bg-transparent text-dark">
+                            <option>USD</option>
+                            <option>EUR</option>
+                        </select>
+                    </div>
+                    <a href="#" class="text-dark me-3"><i class="fa-solid fa-user"></i> Account</a>
+                    <a href="#" class="text-dark me-3"><i class="fa-solid fa-heart"></i> <span class="badge bg-danger">0</span></a>
+                    <a href="#" class="text-dark"><i class="fa-solid fa-cart-shopping"></i> <span class="badge bg-danger">0</span></a>
                 </div>
             </div>
+        </div>
 
-            <div class="menu-items">
-                <div class="item">
-                    <img src="image/pizza2.png" alt="Pizza Pepperoni">
-                    <h4>Pizza with Pepperoni</h4>
-                    <p class="time">14–20 minutes</p>
-                    <div class="price">
-                        <span>$12</span>
-                        <button>+</button>
+        <div class="main-nav">
+            <div class="container d-flex align-items-center py-3">
+                
+                <div class="dropdown me-4">
+                    <button class="btn btn-danger dropbtn d-flex align-items-center">
+                        All Categories
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#">All Categories</a>
+                        <a href="#">Autopart</a>
+                        <a href="#">Accessories</a>
+                        <a href="#">Car Care</a>
+                        <a href="#">Car Electronics</a>
+                        <a href="#">Equipment</a>
+                        <a href="#">Lights</a>
+                        <a href="#">Oils & Fluids</a>
+                        <a href="#">Tires</a>
+                        <a href="#">Wheels</a>
+                        <a href="#">Beauty & Health</a>
+                        <a href="#">Bags & Cases</a>
+                        <a href="#">BB Creams</a>
+                        <a href="#">Body & Bath</a>
+                        <a href="#">Brushes & Tools</a>
+                        <a href="#">Lipstick</a>
+                        <a href="#">Makeup</a>
+                        <a href="#">Mascara</a>
+                        <a href="#">Makeup Palettes</a>
                     </div>
                 </div>
 
-                <div class="item">
-                    <img src="image/pizza2.png" alt="Pizza Cheese">
-                    <h4>Pizza with Cheese</h4>
-                    <p class="time">16–25 minutes</p>
-                    <div class="price">
-                        <span>$14</span>
-                        <button>+</button>
+                <div class="input-group search-area flex-grow-1 me-4">
+                    <input type="text" class="form-control" placeholder="Search for products...">
+                    <button class="btn btn-dark" type="button">Search</button>
+                </div>
+                
+                <nav class="d-none d-lg-block">
+                    <a href="#" class="nav-link-item">Homepages</a>
+                    <a href="#" class="nav-link-item">Categories</a>
+                    <a href="#" class="nav-link-item">Products</a>
+                    <a href="#" class="nav-link-item">Pages</a>
+                    <a href="#" class="nav-link-item">About us</a>
+                    <a href="#" class="nav-link-item">Blog</a>
+                    <a href="#" class="nav-link-item text-danger">🏷 Best Discount</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="content-wrapper container">
+
+        <aside class="sidebar">
+            <h2>SHOP BY CATEGORIES</h2>
+            <ul class="main-categories">
+                <li class="has-submenu" data-category="fashion"><a href="#">Fashion</a></li>
+                <li class="has-submenu" data-category="smartphone"><a href="#">Smartphone</a></li>
+                <li class="has-submenu" data-category="computer"><a href="#">Computer</a></li>
+                <li class="has-submenu" data-category="video"><a href="#">Video</a></li>
+                <li class="has-submenu" data-category="photo"><a href="#">Photo</a></li>
+                <li class="has-submenu" data-category="health"><a href="#">Beauty & Health</a></li>
+                <li class="has-submenu" data-category="accessories"><a href="#">Accessories</a></li>
+            </ul>
+        </aside>
+
+        <div class="product-view-area">
+            
+            <section class="breadcrumb-section">
+                Home / Shop / Autopart / Wheels / <span class="text-danger">High-Performance Carbon Fiber Wheels</span>
+            </section>
+
+            <main class="product-page">
+                
+                <div class="product-images">
+                    <div class="thumbnail-images">
+                        <img src="image/automotive-13-300x300.jpg" data-full="images/automotive-13.jpg" alt="Wheel Thumbnail 1" class="active">
+                        <img src="image/autopart-20.jpg" data-full="images/autopart-20.jpg" alt="Wheel Thumbnail 2">
+                        <img src="image/autopart-14.jpg" data-full="images/autopart-20.jpg" alt="Wheel Thumbnail 3">
+                        <img src="image/automotive-13-300x300.jpg" data-full="images/autopart-20.jpg" alt="Wheel Thumbnail 4">
+                    </div>
+                    
+                    <div class="main-image-container">
+                        <img src="image/automotive-13-700x700.jpg" alt="High-Performance Carbon Fiber Wheel" class="main-product-image">
+                        <span class="sale-badge">-17%</span>
+                        <div class="full-screen-icon"><i class="fas fa-expand"></i></div>
                     </div>
                 </div>
+
+                <div class="product-details">
+                    <span class="brand">Toyota</span>
+                    <h1 class="product-title">High-Performance Carbon Fiber Wheels</h1>
+                    <div class="rating mb-3">
+                        <span class="text-warning">★ 5.00 (1 Review)</span>
+                        <a href="#" class="ms-3 text-danger">Write a review</a>
+                    </div>
+
+                    <ul class="features list-unstyled">
+                        <li><i class="fas fa-check-circle text-success me-2"></i> Direct Replacement</li>
+                        <li><i class="fas fa-check-circle text-success me-2"></i> Trust Quality</li>
+                        <li><i class="fas fa-check-circle text-success me-2"></i> Ensure Fit</li>
+                    </ul>
+
+                    <div class="price-section d-flex align-items-center my-3">
+                        <span class="current-price text-danger fs-3 fw-bold me-3">$499</span>
+                        <span class="old-price text-muted text-decoration-line-through me-3">$599</span>
+                        <span class="save-amount text-danger">(Save $100)</span>
+                    </div>
+
+                    <div class="countdown-section d-flex align-items-center mb-3">
+                        <span class="me-2 fw-bold">Ends in:</span>
+                        <span class="badge bg-dark me-1">770</span>
+                        <span class="badge bg-danger me-1">04</span>
+                        <span class="badge bg-danger me-1">33</span>
+                        <span class="badge bg-danger">52</span>
+                    </div>
+
+                    <p class="stock-status text-success fw-bold mb-3">In stock</p>
+
+                    <div class="actions d-flex align-items-center mb-4">
+                        <div class="quantity-control input-group me-3">
+                            <button class="btn btn-outline-secondary" type="button">-</button>
+                            <input type="number" class="form-control text-center" value="1" min="1">
+                            <button class="btn btn-outline-secondary" type="button">+</button>
+                        </div>
+                        <button class="btn btn-dark add-to-cart me-2">+ ADD TO CART</button>
+                        <button class="btn btn-danger buy-now">BUY NOW</button>
+                    </div>
+
+                    <div class="meta-links mb-4">
+                        <a href="#" class="wishlist me-3"><i class="far fa-heart me-1"></i> Add to wishlist</a>
+                        <a href="#" class="compare"><i class="fas fa-plus me-1"></i> Add to compare</a>
+                    </div>
+
+                    <p class="sku text-muted">SKU: 5YYTX8N686</p>
+                    <p class="categories text-muted">Categories: <a href="#" class="text-danger">Autopart</a>, <a href="#" class="text-danger">Wheels</a></p>
+                    
+                    <div class="social-links mt-3">
+                        <a href="#" class="text-muted me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-muted me-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-muted me-2"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" class="text-muted me-2"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-muted me-2"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                </div> <section class="product-tabs mt-5 w-100">
+            <ul class="nav nav-tabs" id="productTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="description-tab" data-bs-toggle="tab" data-bs-target="#description" type="button" role="tab" aria-controls="description" aria-selected="true">Description</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="specifications-tab" data-bs-toggle="tab" data-bs-target="#specifications" type="button" role="tab" aria-controls="specifications" aria-selected="false">Specifications</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews" type="button" role="tab" aria-controls="reviews" aria-selected="false">Reviews (1)</button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="productTabContent">
+                
+                <div class="tab-pane fade show active" id="description" role="tabpanel" aria-labelledby="description-tab">
+                    <div class="p-4">
+                        <p>Detailed product information goes here. This could include material quality, design process, and warranty details.</p>
+                        <div class="my-4 text-center">
+                            <img src="image/payments-2-1.png" alt="Cash Back Ad" class="img-fluid"> 
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="specifications" role="tabpanel" aria-labelledby="specifications-tab">
+                    <div class="p-4">
+                        <table class="table table-borderless specifications-table">
+                            <tbody>
+                                <tr><td>Hydraulic</td></tr>
+                                <tr><td>Light Vehicle</td></tr>
+                                <tr><td>Mild Steel</td></tr>
+                                <tr><td>Floor Jack</td></tr>
+                                <tr><td>1960 Hundredths Pounds</td></tr>
+                                <tr><td>19.6 lbs.</td></tr>
+                                <tr><td>351 - 400mm</td></tr>
+                                <tr><td>10 - 20mm</td></tr>
+                                <tr><td>Made in India</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="reviews" role="tabpanel" aria-labelledby="reviews-tab">
+                    <div class="p-4">
+                        <div class="review-summary d-flex mb-4">
+                            <div class="rating-breakdown me-5">
+                                <p class="mb-1">5 <i class="fas fa-star text-warning"></i> <span class="review-bar-container"><span class="review-bar active" style="width: 100%;"></span></span> 1</p>
+                                <p class="mb-1">4 <i class="fas fa-star text-warning"></i> <span class="review-bar-container"><span class="review-bar" style="width: 0%;"></span></span> 0</p>
+                                <p class="mb-1">3 <i class="fas fa-star text-warning"></i> <span class="review-bar-container"><span class="review-bar" style="width: 0%;"></span></span> 0</p>
+                                <p class="mb-1">2 <i class="fas fa-star text-warning"></i> <span class="review-bar-container"><span class="review-bar" style="width: 0%;"></span></span> 0</p>
+                                <p class="mb-1">1 <i class="fas fa-star text-warning"></i> <span class="review-bar-container"><span class="review-bar" style="width: 0%;"></span></span> 0</p>
+                            </div>
+                            <div class="overall-rating">
+                                <h4 class="text-danger">5.00</h4>
+                                <p class="text-muted">Overall Rating (1 Review)</p>
+                            </div>
+                        </div>
+
+                        <div class="individual-review pb-3 mb-3 border-bottom">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h5 class="mb-0">Feels good</h5>
+                                <small class="text-muted">Reviewed on Oct 17, 2024</small>
+                            </div>
+                            <p class="text-warning">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </p>
+                            <p>The wrap looks and feels nice especially the suede. It was my first time doing this and some spots were not closed tight. I think I will redo this with the experience, and it will come out better.</p>
+                        </div>
+
+                        <h4 class="mt-4 mb-3">Leave a review</h4>
+                        <form class="review-form">
+                            <p class="text-muted">Your email address will not be published. Required fields are marked *</p>
+                            
+                            <div class="mb-3 d-flex align-items-center">
+                                <label class="form-label me-3">Rating *</label>
+                                <div class="rating-input">
+                                    <i class="far fa-star text-warning"></i><i class="far fa-star text-warning"></i><i class="far fa-star text-warning"></i><i class="far fa-star text-warning"></i><i class="far fa-star text-warning"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3 d-flex flex-wrap">
+                                <span class="text-muted me-3">Pictures (max size: 50kb, max files: 2)</span>
+                                <input type="file" class="form-control-file" name="review-pics" multiple>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="review-email" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="review-email" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="review-name" class="form-label">Name *</label>
+                                    <input type="text" class="form-control" id="review-name" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="review-text" class="form-label">Review *</label>
+                                <textarea class="form-control" id="review-text" rows="4" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-dark submit-review-btn">SUBMIT</button>
+                        </form>
+                    </div>
+                </div>
+
             </div>
+        </section>
+    </div> ```
+            </main>
         </div>
     </div>
-
-    <div class="order">
-        <div class="profile">
-            <img src="image/person.jpg" alt="John Smith">
-            <p>John Smith</p>
-        </div>
-
-        <div class="card">
-            <h4>Universal Card</h4>
-            <p class="number">5214 4587 9658 1452</p>
-            <p class="name">John Smith</p>
-            <p class="date">12/24</p>
-        </div>
-
-        <div class="order-list">
-            <div class="order-header">
-                <h2>Order Menu</h2>
-                <a href="#">See All</a>
-            </div>
-
-            <div class="order-item">
-                <img src="image/pizaa.png" alt="Pizza Mushrooms">
-                <div>
-                    <p>Pizza with Mushrooms</p>
-                    <span>$12</span>
-                </div>
-            </div>
-
-            <div class="order-item">
-                <img src="image/pizaa.png" alt="Meat with Potato">
-                <div>
-                    <p>Meat with Potato</p>
-                    <span>$40</span>
-                </div>
-            </div>
-
-            <hr>
-            <div class="total">
-                <p>Total Price</p>
-                <h3>$52.00</h3>
-            </div>
-            <button class="checkout">Checkout</button>
-        </div>
-    </div>
+    
 </div>
+    <section class="related-products-section container mt-5 mb-5">
+        <h2 class="section-title mb-4">RELATED PRODUCTS</h2>
+        
+        <div class="owl-carousel product-carousel">
+            
+            <div class="product-item text-center">
+                <div class="product-image-container">
+                    <img src="image/autopart-29-300x300.jpg" alt="Camera (GPS)" class="img-fluid">
+                    <div class="product-overlay">
+                        <a href="#" class="overlay-link" title="Add to Wishlist"><i class="far fa-heart"></i></a>
+                        <a href="#" class="overlay-link" title="Compare"><i class="fas fa-arrows-alt-h"></i></a>
+                        <a href="#" class="overlay-link" title="Quick View"><i class="far fa-eye"></i></a>
+                        <a href="#" class="overlay-link" title="Add to Cart"><i class="fas fa-shopping-cart"></i></a>
+                    </div>
+                </div>
+                <div class="product-info mt-3">
+                    <p class="product-name">Camera (GPS) with 130° Wide Angle view Built in Wifi and G-...</p>
+                    <p class="product-price text-danger fw-bold">$180</p>
+                </div>
+            </div>
 
+            <div class="product-item text-center">
+                <div class="product-image-container">
+                    <img src="image/autopart-6-300x300.jpg" alt="Energy Saver Tire" class="img-fluid">
+                    <div class="product-overlay">
+                        <a href="#" class="overlay-link" title="Add to Wishlist"><i class="far fa-heart"></i></a>
+                        <a href="#" class="overlay-link" title="Compare"><i class="fas fa-arrows-alt-h"></i></a>
+                        <a href="#" class="overlay-link" title="Quick View"><i class="far fa-eye"></i></a>
+                        <a href="#" class="overlay-link" title="Add to Cart"><i class="fas fa-shopping-cart"></i></a>
+                    </div>
+                </div>
+                <div class="product-info mt-3">
+                    <p class="product-name">Energy Saver All Season Radial Car Tire for Passenger Cars...</p>
+                    <p class="product-price text-danger fw-bold">$360</p>
+                </div>
+            </div>
+            
+            <div class="product-item text-center">
+                <div class="product-image-container">
+                    <img src="image/autopart-5-300x300.jpg" alt="Fog Lights Assembly" class="img-fluid">
+                    <div class="product-overlay">
+                        <a href="#" class="overlay-link" title="Add to Wishlist"><i class="far fa-heart"></i></a>
+                        <a href="#" class="overlay-link" title="Compare"><i class="fas fa-arrows-alt-h"></i></a>
+                        <a href="#" class="overlay-link" title="Quick View"><i class="far fa-eye"></i></a>
+                        <a href="#" class="overlay-link" title="Add to Cart"><i class="fas fa-shopping-cart"></i></a>
+                    </div>
+                </div>
+                <div class="product-info mt-3">
+                    <p class="product-name">Fog Lights Assembly Replacement for Accord 2007...</p>
+                    <p class="product-price text-danger fw-bold">$223</p>
+                </div>
+            </div>
+            
+            <div class="product-item text-center">
+                <div class="product-image-container">
+                    <img src="image/autopart-10-300x300.jpg" alt="Audi RS Q8 Wheels" class="img-fluid">
+                    <div class="product-overlay">
+                        <a href="#" class="overlay-link" title="Add to Wishlist"><i class="far fa-heart"></i></a>
+                        <a href="#" class="overlay-link" title="Compare"><i class="fas fa-arrows-alt-h"></i></a>
+                        <a href="#" class="overlay-link" title="Quick View"><i class="far fa-eye"></i></a>
+                        <a href="#" class="overlay-link" title="Add to Cart"><i class="fas fa-shopping-cart"></i></a>
+                    </div>
+                </div>
+                <div class="product-info mt-3">
+                    <p class="product-name">Audi RS Q8 Type 53 RS-Forged Light Alloy Wheels</p>
+                    <p class="product-price text-danger fw-bold">$3,805</p>
+                </div>
+            </div>
 
+            </div>
+
+<footer class="main-footer mt-5 pt-5 pb-3">
+        <div class="container"> 
+            <div class="row footer-widgets mb-5">
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h2 class="footer-logo mb-3">Merto</h2>
+                    <p class="footer-address">
+                        29 SE 2nd Ave, Miami <br>
+                        Florida 33131, United States
+                    </p>
+                    <p class="footer-email">info@example.com</p>
+                    <p class="footer-phone mb-4">(+92) 3942 7879</p>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h4 class="footer-title">SHOPPING</h4>
+                    <ul class="footer-links list-unstyled">
+                        <li><a href="#">Wishlist</a></li>
+                        <li><a href="#">Shop by Brand</a></li>
+                        <li><a href="#">Offers</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h4 class="footer-title">INFORMATION</h4>
+                    <ul class="footer-links list-unstyled">
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Help</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h4 class="footer-title">ACCOUNT</h4>
+                    <ul class="footer-links list-unstyled">
+                        <li><a href="#">Cart</a></li>
+                        <li><a href="#">My account</a></li>
+                        <li><a href="#">My orders</a></li>
+                        <li><a href="#">Wishlist</a></li>
+                        <li><a href="#">Affiliate Program</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-12 mb-4">
+                    <h4 class="footer-title">Let's keep in touch</h4>
+                    <div class="newsletter-form input-group mb-3">
+                        <input type="email" class="form-control" placeholder="enter your email address">
+                        <button class="btn btn-danger" type="button"><i class="fas fa-arrow-right"></i></button>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="mid-footer-wrapper">
+            <div class="container">
+                 <div class="mid-footer row text-center py-4 my-4">
+                    <div class="col-md-4 mb-3">
+                        <i class="fas fa-question-circle me-2"></i>
+                        <p class="d-inline-block">Didn't find what you were looking for? <a href="#" class="contact-link">Contact Us</a></p>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <i class="far fa-smile me-2"></i>
+                        <p class="d-inline-block">How can we help you today? <a href="#" class="contact-link">Help Center</a></p>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <i class="far fa-comment-dots me-2"></i>
+                        <p class="d-inline-block">We'd love to hear what you think! <a href="#" class="contact-link">Give Feedback</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="footer-bottom d-flex justify-content-between align-items-center pt-3 border-top">
+                <p class="copyright mb-0">Copyright © Mernto. All Rights Reserved</p>
+                <div class="payment-icons">
+                    <img src="image/payment-icons-1.png" alt="Payment Methods" height="20">
+                </div>
+            </div>
+        </div>
+    </footer>
+  <script src="java.js/java.js"></script>
 </body>
 </html>
